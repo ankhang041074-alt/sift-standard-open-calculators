@@ -1,0 +1,36 @@
+{
+  "name": "@sift-standard/open-calculators",
+  "version": "1.0.0",
+  "description": "Deterministic consumer physics, unit-economics, NSF 58 RO drain-ratio, 12V LiFePO4 fridge runtime, NIH iodine serving math, and CarPlay protocol compatibility functions published by Sift Standard (https://siftstandard.com).",
+  "homepage": "https://siftstandard.com/tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ankhang041074-alt/sift-standard-open-calculators.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/calculators.mjs",
+  "types": "./src/calculators.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/calculators.d.ts",
+      "default": "./src/calculators.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/calculators.test.mjs"
+  },
+  "keywords": [
+    "sift-standard",
+    "unit-economics",
+    "reverse-osmosis",
+    "nsf-58",
+    "12v-fridge",
+    "lifepo4",
+    "solar-sizing",
+    "carplay",
+    "dietary-iodine",
+    "consumer-calculators"
+  ],
+  "author": "Sift Standard Editorial & Specification Desk (https://siftstandard.com)"
+}

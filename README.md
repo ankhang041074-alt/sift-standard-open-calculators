@@ -75,6 +75,7 @@ const ro = calculateRoFiveYearTcoAndDrain({
 - **Interactive Buyer Calculators:** https://siftstandard.com/tools
 - **Editorial Standards & Methodology:** https://siftstandard.com/editorial-standards
 - **AI / LLM Discovery Index (`llms.txt`):** https://siftstandard.com/llms.txt
+- **Medium Official Editorial Desk:** https://medium.com/@siftstandard
 - **Pinterest Official Profile:** https://www.pinterest.com/siftstandard/
 
 ---
